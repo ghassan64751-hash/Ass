@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">المساعد</string>
+    <string name="service_desc">يلتقط زر المايك في الريموت، ويفتح التطبيقات ويكتب البحث بدالك.</string>
+</resources>
